@@ -2,508 +2,508 @@
 
 > Automatically updated daily with the latest remote opportunities from [Benture.io](https://benture.io/)
 
-*Last updated: December 4, 2026 at 02:25 PM UTC*
+*Last updated: December 5, 2026 at 03:16 PM UTC*
 
 <!-- JOBS_START -->
 ## 🎯 100 Current Job Openings
 
-### 💼 [Derivatives Counsel](https://benture.io/job/derivatives-counsel-at-micro1)
+### 💼 [Quantitative Researcher - AI Evaluation](https://benture.io/job/quantitative-researcher-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Contract Attorney (Commercial Counsel)](https://benture.io/job/contract-attorney-commercial-counsel-at-afterquery)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Clinician (Oncology/Hematology)](https://benture.io/job/clinician-oncology-hematology-at-micro1-1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Market Research Methodologist](https://benture.io/job/market-research-methodologist-at-mercor-1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [UKG Product Owner](https://benture.io/job/ukg-product-owner-at-braintrust)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Voice Contributor - Short Audio Collection](https://benture.io/job/voice-contributor-short-audio-collection-at-terac)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Reliability and Quality Analysis Author](https://benture.io/job/reliability-and-quality-analysis-author-at-ixo)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Finance Expert (AI Training)](https://benture.io/job/finance-expert-ai-training-at-afterquery)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Clinical Publications Author](https://benture.io/job/clinical-publications-author-at-micro1-1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Management Consultant, AI Report Evaluation](https://benture.io/job/management-consultant-ai-report-evaluation-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Database Engineer](https://benture.io/job/database-engineer-at-braintrust)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Design Expert](https://benture.io/job/design-expert-at-terac)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [US Tax Statute Analyst](https://benture.io/job/us-tax-statute-analyst-at-ixo)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [ML Research Expert — Benchmark Authoring](https://benture.io/job/ml-research-expert-benchmark-authoring-at-afterquery)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Medical Communications Manager](https://benture.io/job/medical-communications-manager-at-micro1-1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Business Strategy &amp; Decision-Making Expert](https://benture.io/job/business-strategy-decision-making-expert-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Senior Project Manager](https://benture.io/job/senior-project-manager-at-braintrust)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Accounting Professional for AI Data Labeling](https://benture.io/job/accounting-professional-for-ai-data-labeling-at-terac)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [High School Educational Content Author](https://benture.io/job/high-school-educational-content-author-at-ixo)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Physician Evaluation Specialist](https://benture.io/job/physician-evaluation-specialist-at-ixo)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert (Mandarin)](https://benture.io/job/military-operations-expert-mandarin-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Voice Actor (Fiji English Accent)](https://benture.io/job/voice-actor-fiji-english-accent-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Intelligence Expert (Russian Speaking)](https://benture.io/job/military-intelligence-expert-russian-speaking-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Senior Boomi &amp; Oracle Cloud ERP Integration Lead](https://benture.io/job/senior-boomi-oracle-cloud-erp-integration-lead-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Staff Oracle Fusion Financials Lead](https://benture.io/job/staff-oracle-fusion-financials-lead-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Staff Oracle Fusion Order-to-Cash Lead](https://benture.io/job/staff-oracle-fusion-order-to-cash-lead-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Senior Oracle EPM Cloud Implementation Lead](https://benture.io/job/senior-oracle-epm-cloud-implementation-lead-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Oracle Fusion Procure-to-Pay &amp; Fixed Assets Lead](https://benture.io/job/oracle-fusion-procure-to-pay-fixed-assets-lead-at-mercor)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Intelligence Expert (Japanese)](https://benture.io/job/military-intelligence-expert-japanese-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Intelligence Expert - Portuguese Speaking](https://benture.io/job/military-intelligence-expert-portuguese-speaking-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Intelligence Expert (Polish)](https://benture.io/job/military-intelligence-expert-polish-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Intelligence Expert - Spanish Speaking](https://benture.io/job/military-intelligence-expert-spanish-speaking-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert (Polish Speaker)](https://benture.io/job/military-operations-expert-polish-speaker-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert (Portuguese)](https://benture.io/job/military-operations-expert-portuguese-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert (Japanese Speaker)](https://benture.io/job/military-operations-expert-japanese-speaker-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert (Spanish Speaking)](https://benture.io/job/military-operations-expert-spanish-speaking-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert (Russian)](https://benture.io/job/military-operations-expert-russian-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert (French)](https://benture.io/job/military-operations-expert-french-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [French-Speaking Military Intelligence Expert](https://benture.io/job/french-speaking-military-intelligence-expert-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Federal Procurement Specialist](https://benture.io/job/federal-procurement-specialist-at-micro1-1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Rheumatologist](https://benture.io/job/rheumatologist-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Geriatric Medicine Physician (Geriatrician)](https://benture.io/job/geriatric-medicine-physician-geriatrician-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Otolaryngologist (ENT Physician)](https://benture.io/job/otolaryngologist-ent-physician-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [AI Video Evaluator](https://benture.io/job/ai-video-evaluator-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Military Operations Expert](https://benture.io/job/military-operations-expert-at-micro1-5)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Intelligence &amp; Surveillance Expert](https://benture.io/job/intelligence-surveillance-expert-at-micro1-4)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Contract Lawyer](https://benture.io/job/contract-lawyer-at-micro1-1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Derivatives Counsel](https://benture.io/job/derivatives-counsel-at-micro1)
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Medicine Practitioner](https://benture.io/job/medicine-practitioner-at-turing)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Technical Recruiter / Talent Acquisition](https://benture.io/job/technical-recruiter-talent-acquisition-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Orthopedic Surgery Expert](https://benture.io/job/orthopedic-surgery-expert-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Federal Civil Litigation Attorney](https://benture.io/job/federal-civil-litigation-attorney-at-micro1-1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Mental Health Professional](https://benture.io/job/mental-health-professional-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Protective Coatings Inspector](https://benture.io/job/protective-coatings-inspector-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Freight Damage Claims Examiner](https://benture.io/job/freight-damage-claims-examiner-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Elevator and Escalator Adjuster](https://benture.io/job/elevator-and-escalator-adjuster-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Intelligence Analysis Expert](https://benture.io/job/intelligence-analysis-expert-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Senior Book Editor](https://benture.io/job/senior-book-editor-at-micro1-1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Computational Neuroscientist (AI Training)](https://benture.io/job/computational-neuroscientist-ai-training-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Software Engineer, Workflows &amp; Integrations](https://benture.io/job/software-engineer-workflows-integrations-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Software Engineer — Large Codebases](https://benture.io/job/software-engineer-large-codebases-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Life Sciences Research Expert (Python)](https://benture.io/job/life-sciences-research-expert-python-at-micro1-1)
-**🔥 Today** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Materials Science Expert (Coding)](https://benture.io/job/materials-science-expert-coding-at-micro1)
-**🔥 Today** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Inpatient Medical Coder](https://benture.io/job/inpatient-medical-coder-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Military Operations Advisor](https://benture.io/job/military-operations-advisor-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Clinical / Health Domain Expert](https://benture.io/job/clinical-health-domain-expert-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [General Surgeon](https://benture.io/job/general-surgeon-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Critical Care Physician (Intensivist)](https://benture.io/job/critical-care-physician-intensivist-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Communications &amp; Design Expert](https://benture.io/job/communications-design-expert-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Software Engineering Expert](https://benture.io/job/software-engineering-expert-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Procurement Clerk](https://benture.io/job/procurement-clerk-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Data Scientist](https://benture.io/job/data-scientist-at-micro1-2)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Intelligence Agency Officer](https://benture.io/job/intelligence-agency-officer-at-micro1-2)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Intelligence Operations &amp; Collection Expert](https://benture.io/job/intelligence-operations-collection-expert-at-micro1-2)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Defense Analyst](https://benture.io/job/defense-analyst-at-micro1-2)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Humanitarian Aid Representative](https://benture.io/job/humanitarian-aid-representative-at-micro1-1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Military Legal Advisor](https://benture.io/job/military-legal-advisor-at-micro1-1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Data Science Specialist](https://benture.io/job/data-science-specialist-at-micro1-2)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Signals Intelligence (SIGINT) Expert](https://benture.io/job/signals-intelligence-sigint-expert-at-micro1-1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Irregular Warfare Expert](https://benture.io/job/irregular-warfare-expert-at-micro1-1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Geopolitical Risk Advisor](https://benture.io/job/geopolitical-risk-advisor-at-micro1-1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Military Training and Readiness Advisor](https://benture.io/job/military-training-and-readiness-advisor-at-micro1-1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Military Operations Expert](https://benture.io/job/military-operations-expert-at-micro1-4)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Intelligence &amp; Surveillance Expert](https://benture.io/job/intelligence-surveillance-expert-at-micro1-3)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Intelligence &amp; Surveillance Expert](https://benture.io/job/intelligence-surveillance-expert-at-micro1-2)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Military Operations Expert – Ukraine](https://benture.io/job/military-operations-expert-ukraine-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Military Operations Expert](https://benture.io/job/military-operations-expert-at-micro1-3)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Intelligence &amp; Surveillance Expert](https://benture.io/job/intelligence-surveillance-expert-at-micro1-1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Military Operations Expert](https://benture.io/job/military-operations-expert-at-micro1-2)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Intelligence &amp; Surveillance Expert](https://benture.io/job/intelligence-surveillance-expert-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Insurance Claims Expert (Liability &amp; Property)](https://benture.io/job/insurance-claims-expert-liability-property-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Vehicle &amp; Equipment Auction Inspector](https://benture.io/job/vehicle-equipment-auction-inspector-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Property Claims and Disaster Inspector](https://benture.io/job/property-claims-and-disaster-inspector-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Surveillance Specialist](https://benture.io/job/surveillance-specialist-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Senior Intelligence Analyst - East Asia/E. Europe](https://benture.io/job/senior-intelligence-analyst-east-asia-e-europe-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 3 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Loading Supervisor &amp; Cargo Inspector](https://benture.io/job/loading-supervisor-cargo-inspector-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 3 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Industrial Parts &amp; Quoting Specialist](https://benture.io/job/industrial-parts-quoting-specialist-at-micro1)
-**📅 2 days ago** | 🌐 Remote
+**📅 3 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Social and Community Lead](https://benture.io/job/social-and-community-lead-at-micro1)
-**📅 2 days ago** | 🌐 Remote
+**📅 3 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Growth Marketing Manager](https://benture.io/job/growth-marketing-manager-at-micro1)
-**📅 2 days ago** | 🌐 Remote
+**📅 3 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Marketing Director](https://benture.io/job/marketing-director-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Marketing Analytics Lead](https://benture.io/job/marketing-analytics-lead-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Product and Commercial Marketing Lead](https://benture.io/job/product-and-commercial-marketing-lead-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Senior Fire Officer &amp; Pre-Incident Plan Reviewer](https://benture.io/job/senior-fire-officer-pre-incident-plan-reviewer-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Senior Construction Foreman and Estimator](https://benture.io/job/senior-construction-foreman-and-estimator-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Robotics Generalist](https://benture.io/job/robotics-generalist-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Fleet Safety / Dashcam Event Reviewer](https://benture.io/job/fleet-safety-dashcam-event-reviewer-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [National Security Technology Expert](https://benture.io/job/national-security-technology-expert-at-micro1-1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [5-Axis &amp; Mill-Turn CAM Expert (Autodesk Fusion)](https://benture.io/job/5-axis-mill-turn-cam-expert-autodesk-fusion-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Travel Agent](https://benture.io/job/travel-agent-at-micro1-1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Parking Compliance and Citation Review Specialist](https://benture.io/job/parking-compliance-and-citation-review-specialist-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Parcel Delivery Claims Specialist](https://benture.io/job/parcel-delivery-claims-specialist-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Grocery Store Associate](https://benture.io/job/grocery-store-associate-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Electronics Sales Associate](https://benture.io/job/electronics-sales-associate-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Combat Arms &amp; Targeting SME](https://benture.io/job/combat-arms-targeting-sme-at-micro1-1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [AI Agent Tester](https://benture.io/job/ai-agent-tester-at-micro1-4)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [3D Motion Evaluator](https://benture.io/job/3d-motion-evaluator-at-turing-1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [Government Expert, Federal &amp; State](https://benture.io/job/government-expert-federal-state-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [State HR &amp; EEO Specialist](https://benture.io/job/state-hr-eeo-specialist-at-micro1)
-**📅 2 days ago** | 🌐 Remote
-
----
-
-### 💼 [State Disability &amp; Benefits Claims Specialist](https://benture.io/job/state-disability-benefits-claims-specialist-at-micro1)
 **📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [State Procurement Specialist](https://benture.io/job/state-procurement-specialist-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Federal Cybersecurity Specialist (ISSO/ISSM)](https://benture.io/job/federal-cybersecurity-specialist-isso-issm-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Federal Grants Management Specialist](https://benture.io/job/federal-grants-management-specialist-at-micro1-1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Federal Human Resources Specialist](https://benture.io/job/federal-human-resources-specialist-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Technical 3D Artist (Simulation)](https://benture.io/job/technical-3d-artist-simulation-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Internal Medicine Physician](https://benture.io/job/internal-medicine-physician-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Funds Attorney](https://benture.io/job/funds-attorney-at-micro1-3)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [M&amp;A Attorney](https://benture.io/job/m-a-attorney-at-micro1-3)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Junior Transactional Attorney](https://benture.io/job/junior-transactional-attorney-at-micro1-1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Legal Counsel](https://benture.io/job/legal-counsel-at-micro1-1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Oncologist](https://benture.io/job/oncologist-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Emergency Medicine Physician](https://benture.io/job/emergency-medicine-physician-at-micro1-1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [CAM Programmer (Autodesk Fusion)](https://benture.io/job/cam-programmer-autodesk-fusion-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [OB/GYN Physician](https://benture.io/job/ob-gyn-physician-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Infectious Disease Physician](https://benture.io/job/infectious-disease-physician-at-micro1)
-**📅 3 days ago** | 🌐 Remote
-
----
-
-### 💼 [Simulation Engineer (Physics Calibration)](https://benture.io/job/simulation-engineer-physics-calibration-at-micro1)
-**📅 4 days ago** | 🌐 Remote
-
----
-
-### 💼 [Physician Expert Panel](https://benture.io/job/physician-expert-panel-at-micro1)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Nephrologist](https://benture.io/job/nephrologist-at-micro1)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Endocrinologist](https://benture.io/job/endocrinologist-at-micro1)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Ophthalmologist](https://benture.io/job/ophthalmologist-at-micro1)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Dermatologist](https://benture.io/job/dermatologist-at-micro1)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Software Developer (AI Research, Mac Required)](https://benture.io/job/software-developer-ai-research-mac-required-at-mercor)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Cybersecurity &amp; Reverse Engineering](https://benture.io/job/cybersecurity-reverse-engineering-at-mercor)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Software Developer (Must Own a Mac)](https://benture.io/job/software-developer-must-own-a-mac-at-mercor)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Quantum Computing Software Developer](https://benture.io/job/quantum-computing-software-developer-at-mercor)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Chip Design (EDA, RTL, Analog &amp; FPGA)](https://benture.io/job/chip-design-eda-rtl-analog-fpga-at-mercor)
-**📅 5 days ago** | 🌐 Remote
-
----
-
-### 💼 [Contract Lawyer](https://benture.io/job/contract-lawyer-at-micro1)
-**📅 6 days ago** | 🌐 Remote
-
----
-
-### 💼 [Transactional Attorney](https://benture.io/job/transactional-attorney-at-micro1-4)
-**📅 6 days ago** | 🌐 Remote
 
 ---
 
