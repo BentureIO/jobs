@@ -2,507 +2,507 @@
 
 > Automatically updated daily with the latest remote opportunities from [Benture.io](https://benture.io/)
 
-*Last updated: December 6, 2026 at 03:19 PM UTC*
+*Last updated: December 7, 2026 at 06:37 PM UTC*
 
 <!-- JOBS_START -->
 ## 🎯 100 Current Job Openings
 
-### 💼 [Computational Biology Researcher](https://benture.io/job/computational-biology-researcher-at-afterquery)
+### 💼 [Legal Scenario Author](https://benture.io/job/legal-scenario-author-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [CMC, Manufacturing &amp; Quality Expert](https://benture.io/job/cmc-manufacturing-quality-expert-at-mercor)
+### 💼 [Trade Surveillance &amp; Markets Compliance Expert](https://benture.io/job/trade-surveillance-markets-compliance-expert-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Editorial &amp; Deck Designer, AI Training](https://benture.io/job/editorial-deck-designer-ai-training-at-braintrust)
+### 💼 [Senior Accountant — AI Evaluation](https://benture.io/job/senior-accountant-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Special Education Teacher](https://benture.io/job/special-education-teacher-at-ixo)
+### 💼 [Private Equity &amp; Credit Expert (AI Training)](https://benture.io/job/private-equity-credit-expert-ai-training-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computer Architecture Researcher](https://benture.io/job/computer-architecture-researcher-at-afterquery)
+### 💼 [Chartered Accountant — AI Evaluation](https://benture.io/job/chartered-accountant-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Affairs &amp; Commercial Expert](https://benture.io/job/medical-affairs-commercial-expert-at-mercor)
+### 💼 [Fractional CTO / Technical Advisor](https://benture.io/job/fractional-cto-technical-advisor-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Architectural Visualization Specialist](https://benture.io/job/architectural-visualization-specialist-at-braintrust)
+### 💼 [CPA — Accounting Schedules and Close](https://benture.io/job/cpa-accounting-schedules-and-close-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Undergraduate Research Contributor](https://benture.io/job/undergraduate-research-contributor-at-ixo)
+### 💼 [QA Automation Engineer – Web3](https://benture.io/job/qa-automation-engineer-web3-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Applied Cryptography Researcher](https://benture.io/job/applied-cryptography-researcher-at-afterquery)
+### 💼 [Federal Litigation and Motion Specialist](https://benture.io/job/federal-litigation-and-motion-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Sales &amp; Marketing Strategy Consultant](https://benture.io/job/sales-marketing-strategy-consultant-at-micro1-1)
+### 💼 [QA Automation Engineer - Web3](https://benture.io/job/qa-automation-engineer-web3-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Payer Landscape &amp; Reimbursement Analyst](https://benture.io/job/payer-landscape-reimbursement-analyst-at-mercor)
+### 💼 [Litigation Attorney](https://benture.io/job/litigation-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Music Producer &amp; Audio Post Specialist](https://benture.io/job/music-producer-audio-post-specialist-at-braintrust)
+### 💼 [Commercial Video Editor &amp; Post Lead](https://benture.io/job/commercial-video-editor-post-lead-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Smartphone Video Collection Study Participant](https://benture.io/job/smartphone-video-collection-study-participant-at-terac)
+### 💼 [Technology Transactions Counsel](https://benture.io/job/technology-transactions-counsel-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Hospitalist Documentation Adjudicator](https://benture.io/job/hospitalist-documentation-adjudicator-at-ixo)
+### 💼 [Military Intelligence Expert – Spanish Speaking](https://benture.io/job/military-intelligence-expert-spanish-speaking-at-micro1-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Algorithms and Theory Researcher](https://benture.io/job/algorithms-and-theory-researcher-at-afterquery)
+### 💼 [Music Producer &amp; Audio Post - AI Training](https://benture.io/job/music-producer-audio-post-ai-training-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Game Developer / Game Artist (Mac)](https://benture.io/job/game-developer-game-artist-mac-at-mercor)
+### 💼 [Junior Transactional Attorney](https://benture.io/job/junior-transactional-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [AML/KYC Financial Crime Investigator](https://benture.io/job/aml-kyc-financial-crime-investigator-at-braintrust)
+### 💼 [Military Intelligence Expert – Japanese](https://benture.io/job/military-intelligence-expert-japanese-at-micro1-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Revit Architect](https://benture.io/job/revit-architect-at-terac)
+### 💼 [Content Marketing Manager](https://benture.io/job/content-marketing-manager-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Paramedic](https://benture.io/job/paramedic-at-ixo)
+### 💼 [Commercial Counsel — Contract Review](https://benture.io/job/commercial-counsel-contract-review-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Database Systems Researcher](https://benture.io/job/database-systems-researcher-at-afterquery)
+### 💼 [Research Mathematician (Writing &amp; Peer Review)](https://benture.io/job/research-mathematician-writing-peer-review-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Product Designer &amp; 3D Rendering Artist](https://benture.io/job/product-designer-3d-rendering-artist-at-mercor)
+### 💼 [Software Engineer - AI Code Evaluation](https://benture.io/job/software-engineer-ai-code-evaluation-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Credit Research Analyst](https://benture.io/job/credit-research-analyst-at-braintrust)
+### 💼 [Contract Negotiation Reviewer](https://benture.io/job/contract-negotiation-reviewer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Brand Image Evaluator](https://benture.io/job/brand-image-evaluator-at-terac)
+### 💼 [Supply Chain Expert, Furniture &amp; Home Goods](https://benture.io/job/supply-chain-expert-furniture-home-goods-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Communications Specialist](https://benture.io/job/medical-communications-specialist-at-ixo)
+### 💼 [Insurance Underwriting &amp; Claims Expert](https://benture.io/job/insurance-underwriting-claims-expert-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Open Source Maintainer](https://benture.io/job/open-source-maintainer-at-afterquery)
+### 💼 [Corporate Transactions Specialist](https://benture.io/job/corporate-transactions-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Independent Professional (AI Training)](https://benture.io/job/independent-professional-ai-training-at-micro1)
+### 💼 [Senior Java Engineer (Codebase Owner)](https://benture.io/job/senior-java-engineer-codebase-owner-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Architect / Interior / Trade Show Designer](https://benture.io/job/architect-interior-trade-show-designer-at-mercor)
+### 💼 [Editorial, Deck &amp; Document Designer - AI Training](https://benture.io/job/editorial-deck-document-designer-ai-training-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Quantitative Research &amp; Trading Expert](https://benture.io/job/quantitative-research-trading-expert-at-braintrust)
+### 💼 [M&amp;A Transactions Attorney](https://benture.io/job/m-a-transactions-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Photography Evaluator](https://benture.io/job/photography-evaluator-at-terac)
+### 💼 [Computational Biologist](https://benture.io/job/computational-biologist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Regulatory Medical Writer](https://benture.io/job/regulatory-medical-writer-at-ixo)
+### 💼 [Brand &amp; Advertising Art Director](https://benture.io/job/brand-advertising-art-director-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Internal Auditor (SOX and IT Audit)](https://benture.io/job/senior-internal-auditor-sox-and-it-audit-at-afterquery)
+### 💼 [Management Consulting Specialist](https://benture.io/job/management-consulting-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Sales &amp; Marketing Strategy Consultant](https://benture.io/job/sales-marketing-strategy-consultant-at-micro1)
+### 💼 [Operations Research &amp; Applied Math Specialist](https://benture.io/job/operations-research-applied-math-specialist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Healthcare Rubrics Expert (AI Evaluation)](https://benture.io/job/healthcare-rubrics-expert-ai-evaluation-at-mercor)
+### 💼 [Medical Doctor - AI Evaluation](https://benture.io/job/medical-doctor-ai-evaluation-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Commodities Research Analyst](https://benture.io/job/commodities-research-analyst-at-braintrust)
+### 💼 [UI/UX Designer, In-Car Experience](https://benture.io/job/ui-ux-designer-in-car-experience-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Legal Specialist (Paid Engagement)](https://benture.io/job/legal-specialist-paid-engagement-at-terac)
+### 💼 [Financial Advisor — AI Evaluation](https://benture.io/job/financial-advisor-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Youth Trauma Mental Health Specialist](https://benture.io/job/youth-trauma-mental-health-specialist-at-ixo)
+### 💼 [Applied Statistician](https://benture.io/job/applied-statistician-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Engineering Task Author](https://benture.io/job/computational-engineering-task-author-at-afterquery)
+### 💼 [Commercial Video Editor &amp; Post-Production Lead](https://benture.io/job/commercial-video-editor-post-production-lead-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Teacher (AI Training)](https://benture.io/job/teacher-ai-training-at-micro1)
+### 💼 [Lead Content Author](https://benture.io/job/lead-content-author-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Financial Services Rubrics Expert](https://benture.io/job/financial-services-rubrics-expert-at-mercor)
+### 💼 [Patent Attorney](https://benture.io/job/patent-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [OCaml &amp; Functional Programming Expert](https://benture.io/job/ocaml-functional-programming-expert-at-braintrust)
+### 💼 [Civil/Structural Field Engineer](https://benture.io/job/civil-structural-field-engineer-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Video Recording Study Participant](https://benture.io/job/video-recording-study-participant-at-terac)
+### 💼 [Senior Motion Designer &amp; Creative Technologist](https://benture.io/job/senior-motion-designer-creative-technologist-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Developmental Psychology Researcher](https://benture.io/job/developmental-psychology-researcher-at-ixo)
+### 💼 [Content Author](https://benture.io/job/content-author-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Earth, Ocean &amp; Climate Science Task Author](https://benture.io/job/earth-ocean-climate-science-task-author-at-afterquery)
+### 💼 [Real Estate Broker](https://benture.io/job/real-estate-broker-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Creative Professional (Domain Expert)](https://benture.io/job/creative-professional-domain-expert-at-micro1)
+### 💼 [Process &amp; Chemical Plant Engineer](https://benture.io/job/process-chemical-plant-engineer-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Legal Rubrics Expert](https://benture.io/job/legal-rubrics-expert-at-mercor)
+### 💼 [Brand &amp; Advertising Art Director (AI)](https://benture.io/job/brand-advertising-art-director-ai-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Trade Surveillance Expert (AI Training)](https://benture.io/job/trade-surveillance-expert-ai-training-at-braintrust)
+### 💼 [Content Writer / Content Author](https://benture.io/job/content-writer-content-author-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Presentation Slide Deck Evaluator (AI Training)](https://benture.io/job/presentation-slide-deck-evaluator-ai-training-at-terac)
+### 💼 [Senior Mechanical &amp; Hardware Design Engineer](https://benture.io/job/senior-mechanical-hardware-design-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Physics Research Specialist](https://benture.io/job/physics-research-specialist-at-ixo)
+### 💼 [Materials Characterisation Scientist](https://benture.io/job/materials-characterisation-scientist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Physics Researcher](https://benture.io/job/computational-physics-researcher-at-afterquery)
+### 💼 [Editorial, Deck &amp; Document Designer](https://benture.io/job/editorial-deck-document-designer-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Social Work &amp; Community Services Expert](https://benture.io/job/social-work-community-services-expert-at-micro1)
+### 💼 [Head of Recruiting, Product &amp; Engineering](https://benture.io/job/head-of-recruiting-product-engineering-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Rubrics Expert - Technology &amp; Software](https://benture.io/job/rubrics-expert-technology-software-at-mercor)
+### 💼 [Mechanical Simulation Engineer](https://benture.io/job/mechanical-simulation-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Private Equity &amp; Private Credit Expert](https://benture.io/job/private-equity-private-credit-expert-at-braintrust)
+### 💼 [Field Ecologist &amp; Wildlife/Fisheries Biologist](https://benture.io/job/field-ecologist-wildlife-fisheries-biologist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Technical Presentation Reviewer (AI Training)](https://benture.io/job/technical-presentation-reviewer-ai-training-at-terac)
+### 💼 [3D Generalist (Modeling, Rigging &amp; Animation)](https://benture.io/job/3d-generalist-modeling-rigging-animation-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Machine Learning Materials Researcher](https://benture.io/job/machine-learning-materials-researcher-at-ixo)
+### 💼 [Hardware Design Engineer (AI Dataset Review)](https://benture.io/job/hardware-design-engineer-ai-dataset-review-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Materials Science Researcher](https://benture.io/job/computational-materials-science-researcher-at-afterquery)
+### 💼 [Senior Software Engineer (AI Code Review)](https://benture.io/job/senior-software-engineer-ai-code-review-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Outlook Expert — Sales (AI Training)](https://benture.io/job/outlook-expert-sales-ai-training-at-mercor)
+### 💼 [Experimental Biologist &amp; Physiologist](https://benture.io/job/experimental-biologist-physiologist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Project Manager](https://benture.io/job/project-manager-at-braintrust)
+### 💼 [Architectural Visualization Specialist](https://benture.io/job/architectural-visualization-specialist-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Voice Recording Contributor](https://benture.io/job/voice-recording-contributor-at-terac)
+### 💼 [Merchandising Program Specialist](https://benture.io/job/merchandising-program-specialist-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Engineering Problem Author](https://benture.io/job/engineering-problem-author-at-ixo)
+### 💼 [Software Engineering Contributor](https://benture.io/job/software-engineering-contributor-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Chemistry Researcher (Task Author)](https://benture.io/job/computational-chemistry-researcher-task-author-at-afterquery)
+### 💼 [Analytical &amp; Physical Chemist](https://benture.io/job/analytical-physical-chemist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Finance Outlook Expert](https://benture.io/job/finance-outlook-expert-at-mercor)
+### 💼 [Music Producer &amp; Audio Post Specialist (AI)](https://benture.io/job/music-producer-audio-post-specialist-ai-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Brand Designer - Vehicle Fleet Branding](https://benture.io/job/brand-designer-vehicle-fleet-branding-at-braintrust)
+### 💼 [Social Media Coordinator](https://benture.io/job/social-media-coordinator-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [AI Assistant Usage Study Participant (Mac)](https://benture.io/job/ai-assistant-usage-study-participant-mac-at-terac)
+### 💼 [ML Benchmark Researcher](https://benture.io/job/ml-benchmark-researcher-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Equity Research Workflow Reviewer](https://benture.io/job/equity-research-workflow-reviewer-at-ixo)
+### 💼 [Clinical &amp; Biomedical Measurement Scientist](https://benture.io/job/clinical-biomedical-measurement-scientist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Biology &amp; Bioinformatics Task Author](https://benture.io/job/computational-biology-bioinformatics-task-author-at-afterquery)
+### 💼 [Senior CAD &amp; Simulation Engineer](https://benture.io/job/senior-cad-simulation-engineer-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Legal Outlook Expert (AI Training)](https://benture.io/job/legal-outlook-expert-ai-training-at-mercor)
+### 💼 [Software Engineer](https://benture.io/job/software-engineer-at-mercor-4)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Brand Designer, Multi-Brand Identity System](https://benture.io/job/brand-designer-multi-brand-identity-system-at-braintrust)
+### 💼 [Senior Software Engineer (Scala)](https://benture.io/job/senior-software-engineer-scala-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [P&amp;C Insurance Expert - AI Training](https://benture.io/job/p-c-insurance-expert-ai-training-at-terac)
+### 💼 [Full-Stack Engineer (Next.js)](https://benture.io/job/full-stack-engineer-next-js-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Creative Software QA Engineer](https://benture.io/job/creative-software-qa-engineer-at-ixo)
+### 💼 [Power Systems &amp; Protection Engineer](https://benture.io/job/power-systems-protection-engineer-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Mathematics Researcher](https://benture.io/job/computational-mathematics-researcher-at-afterquery)
+### 💼 [Human-AI Interaction Evaluator](https://benture.io/job/human-ai-interaction-evaluator-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Outlook Expert — Professional Services](https://benture.io/job/outlook-expert-professional-services-at-mercor)
+### 💼 [Responsible AI / Security Specialist](https://benture.io/job/responsible-ai-security-specialist-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [AI Photography Art Director](https://benture.io/job/ai-photography-art-director-at-braintrust)
+### 💼 [Merchandising Manager](https://benture.io/job/merchandising-manager-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Economist for AI Training](https://benture.io/job/economist-for-ai-training-at-terac)
+### 💼 [Senior Full-Stack Engineer (Next.js)](https://benture.io/job/senior-full-stack-engineer-next-js-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Mobile Software Task Engineer](https://benture.io/job/mobile-software-task-engineer-at-ixo)
+### 💼 [Ocean, Atmosphere &amp; Earth Observation Scientist](https://benture.io/job/ocean-atmosphere-earth-observation-scientist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Machine Learning Research Expert](https://benture.io/job/machine-learning-research-expert-at-afterquery)
+### 💼 [Research Engineer (Scientific Computing)](https://benture.io/job/research-engineer-scientific-computing-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Product Evaluation Panelist](https://benture.io/job/senior-product-evaluation-panelist-at-mercor)
+### 💼 [DevOps / Infrastructure Engineer](https://benture.io/job/devops-infrastructure-engineer-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [AML/KYC Investigator](https://benture.io/job/aml-kyc-investigator-at-braintrust)
+### 💼 [Sr UX/UI Designer, In-Car Experience](https://benture.io/job/sr-ux-ui-designer-in-car-experience-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Kinyarwanda Transcriptionist](https://benture.io/job/kinyarwanda-transcriptionist-at-terac)
+### 💼 [CAD Design Instructor](https://benture.io/job/cad-design-instructor-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Outpatient Medical Coder](https://benture.io/job/outpatient-medical-coder-at-ixo)
+### 💼 [Mechanical &amp; Aerospace Test &amp; Reliability Engineer](https://benture.io/job/mechanical-aerospace-test-reliability-engineer-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Quantitative Research Expert](https://benture.io/job/quantitative-research-expert-at-afterquery)
+### 💼 [Senior Python Software Engineer](https://benture.io/job/senior-python-software-engineer-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Domain Professional - Product Evaluator](https://benture.io/job/domain-professional-product-evaluator-at-mercor)
+### 💼 [Formal Mathematics Specialist](https://benture.io/job/formal-mathematics-specialist-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Product/Experience Designer](https://benture.io/job/senior-product-experience-designer-at-braintrust)
+### 💼 [Part-Time D2C Sales Representative](https://benture.io/job/part-time-d2c-sales-representative-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Data Analytics Expert - Benchmark Evaluation](https://benture.io/job/data-analytics-expert-benchmark-evaluation-at-terac)
+### 💼 [Secure Software Task Engineer](https://benture.io/job/secure-software-task-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Spanish Voice Actor (Mexican Spanish)](https://benture.io/job/spanish-voice-actor-mexican-spanish-at-ixo)
+### 💼 [Public Sector Expert](https://benture.io/job/public-sector-expert-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Data Scientist (Contract)](https://benture.io/job/data-scientist-contract-at-afterquery)
+### 💼 [Computational Life Sciences Expert](https://benture.io/job/computational-life-sciences-expert-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Finance Expert (CPA/FP&amp;A/Audit)](https://benture.io/job/finance-expert-cpa-fp-a-audit-at-mercor)
+### 💼 [Customer Service / E-commerce Specialist](https://benture.io/job/customer-service-e-commerce-specialist-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Video Content Producer](https://benture.io/job/senior-video-content-producer-at-braintrust)
+### 💼 [Senior Full-Stack Engineer (Technical Audit)](https://benture.io/job/senior-full-stack-engineer-technical-audit-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Finance Expert for AI Training](https://benture.io/job/finance-expert-for-ai-training-at-terac)
+### 💼 [Open-Source Maintainer](https://benture.io/job/open-source-maintainer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Biostatistical Problem Author](https://benture.io/job/biostatistical-problem-author-at-ixo)
+### 💼 [Energy Expert](https://benture.io/job/energy-expert-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Econometrics Expert](https://benture.io/job/econometrics-expert-at-afterquery)
+### 💼 [AI Assistant Rater](https://benture.io/job/ai-assistant-rater-at-turing-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Video Editor (AI Training Tasks)](https://benture.io/job/video-editor-ai-training-tasks-at-mercor)
+### 💼 [Mechanical CAD Engineer](https://benture.io/job/mechanical-cad-engineer-at-mercor-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Lead Payer Integration Architect](https://benture.io/job/lead-payer-integration-architect-at-braintrust)
+### 💼 [Senior Graphic Designer (Canva)](https://benture.io/job/senior-graphic-designer-canva-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Compliance Expert - AI Training Tasks](https://benture.io/job/compliance-expert-ai-training-tasks-at-terac)
+### 💼 [Mechanical Product Design Engineer](https://benture.io/job/mechanical-product-design-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Data Scientist](https://benture.io/job/data-scientist-at-ixo)
+### 💼 [Agriculture Expert](https://benture.io/job/agriculture-expert-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Biostatistics Expert](https://benture.io/job/biostatistics-expert-at-afterquery)
+### 💼 [Quality Control Engineer - AI Data Evaluation](https://benture.io/job/quality-control-engineer-ai-data-evaluation-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Smartphone Video Data Collector (AI)](https://benture.io/job/smartphone-video-data-collector-ai-at-micro1)
+### 💼 [Finance Domain Expert (AI Training)](https://benture.io/job/finance-domain-expert-ai-training-at-mercor-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Commercial &amp; M&amp;A Legal Reviewer](https://benture.io/job/commercial-m-a-legal-reviewer-at-mercor)
+### 💼 [Plant Reliability Engineer - AI Training](https://benture.io/job/plant-reliability-engineer-ai-training-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Forward-Deployed Engineer (Vercel/Next.js)](https://benture.io/job/forward-deployed-engineer-vercel-next-js-at-braintrust)
+### 💼 [Data Engineer — Early Career](https://benture.io/job/data-engineer-early-career-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Government &amp; Public Policy AI Trainer](https://benture.io/job/government-public-policy-ai-trainer-at-terac)
+### 💼 [Radioactive Materials &amp; Health Physics Expert](https://benture.io/job/radioactive-materials-health-physics-expert-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Econometrics Researcher (AI Evaluation)](https://benture.io/job/econometrics-researcher-ai-evaluation-at-ixo)
+### 💼 [Nutrition Domain Expert (AI Data)](https://benture.io/job/nutrition-domain-expert-ai-data-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
