@@ -2,507 +2,507 @@
 
 > Automatically updated daily with the latest remote opportunities from [Benture.io](https://benture.io/)
 
-*Last updated: December 7, 2026 at 06:37 PM UTC*
+*Last updated: December 8, 2026 at 05:45 PM UTC*
 
 <!-- JOBS_START -->
 ## 🎯 100 Current Job Openings
 
-### 💼 [Legal Scenario Author](https://benture.io/job/legal-scenario-author-at-ixo)
+### 💼 [Accountant - AI Financial Work Review](https://benture.io/job/accountant-ai-financial-work-review-at-terac)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Trade Surveillance &amp; Markets Compliance Expert](https://benture.io/job/trade-surveillance-markets-compliance-expert-at-braintrust)
+### 💼 [Mandarin Research Reviewer](https://benture.io/job/mandarin-research-reviewer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Accountant — AI Evaluation](https://benture.io/job/senior-accountant-ai-evaluation-at-ixo)
+### 💼 [Senior AI Benchmarking Expert](https://benture.io/job/senior-ai-benchmarking-expert-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Private Equity &amp; Credit Expert (AI Training)](https://benture.io/job/private-equity-credit-expert-ai-training-at-braintrust)
+### 💼 [Industrial and Manufacturing Engineer](https://benture.io/job/industrial-and-manufacturing-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Chartered Accountant — AI Evaluation](https://benture.io/job/chartered-accountant-ai-evaluation-at-ixo)
+### 💼 [Property Media &amp; Data Collection Intern](https://benture.io/job/property-media-data-collection-intern-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Fractional CTO / Technical Advisor](https://benture.io/job/fractional-cto-technical-advisor-at-braintrust)
+### 💼 [CAD Manufacturing Evaluation Specialist](https://benture.io/job/cad-manufacturing-evaluation-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [CPA — Accounting Schedules and Close](https://benture.io/job/cpa-accounting-schedules-and-close-at-ixo)
+### 💼 [Data Operations Team Lead](https://benture.io/job/data-operations-team-lead-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [QA Automation Engineer – Web3](https://benture.io/job/qa-automation-engineer-web3-at-braintrust-1)
+### 💼 [AI Model Benchmarking Intern](https://benture.io/job/ai-model-benchmarking-intern-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Federal Litigation and Motion Specialist](https://benture.io/job/federal-litigation-and-motion-specialist-at-ixo)
+### 💼 [CAD Model and Drawing Specialist](https://benture.io/job/cad-model-and-drawing-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [QA Automation Engineer - Web3](https://benture.io/job/qa-automation-engineer-web3-at-braintrust)
+### 💼 [AI Software Development Intern](https://benture.io/job/ai-software-development-intern-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Litigation Attorney](https://benture.io/job/litigation-attorney-at-ixo)
+### 💼 [Biomedical Engineering Specialist](https://benture.io/job/biomedical-engineering-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Commercial Video Editor &amp; Post Lead](https://benture.io/job/commercial-video-editor-post-lead-at-braintrust-1)
+### 💼 [AI Data Collection Contributor (Indonesian)](https://benture.io/job/ai-data-collection-contributor-indonesian-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Technology Transactions Counsel](https://benture.io/job/technology-transactions-counsel-at-ixo)
+### 💼 [Scientific Task Solver](https://benture.io/job/scientific-task-solver-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Military Intelligence Expert – Spanish Speaking](https://benture.io/job/military-intelligence-expert-spanish-speaking-at-micro1-1)
+### 💼 [AI Data Collection Contributor (Spanish)](https://benture.io/job/ai-data-collection-contributor-spanish-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Music Producer &amp; Audio Post - AI Training](https://benture.io/job/music-producer-audio-post-ai-training-at-braintrust)
+### 💼 [PowerPoint Design Specialist](https://benture.io/job/powerpoint-design-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Junior Transactional Attorney](https://benture.io/job/junior-transactional-attorney-at-ixo)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-8)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Military Intelligence Expert – Japanese](https://benture.io/job/military-intelligence-expert-japanese-at-micro1-1)
+### 💼 [Parametric CAD &amp; Manufacturing Specialist](https://benture.io/job/parametric-cad-manufacturing-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Content Marketing Manager](https://benture.io/job/content-marketing-manager-at-braintrust)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-7)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Commercial Counsel — Contract Review](https://benture.io/job/commercial-counsel-contract-review-at-ixo)
+### 💼 [Polyphonic Music Transcriber](https://benture.io/job/polyphonic-music-transcriber-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Research Mathematician (Writing &amp; Peer Review)](https://benture.io/job/research-mathematician-writing-peer-review-at-afterquery)
+### 💼 [Senior AI Consultant](https://benture.io/job/senior-ai-consultant-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Software Engineer - AI Code Evaluation](https://benture.io/job/software-engineer-ai-code-evaluation-at-braintrust-1)
+### 💼 [Data Quality Analyst](https://benture.io/job/data-quality-analyst-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Contract Negotiation Reviewer](https://benture.io/job/contract-negotiation-reviewer-at-ixo)
+### 💼 [Principal Data Visualization Engineer](https://benture.io/job/principal-data-visualization-engineer-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Supply Chain Expert, Furniture &amp; Home Goods](https://benture.io/job/supply-chain-expert-furniture-home-goods-at-afterquery)
+### 💼 [Executive Presentation Specialist](https://benture.io/job/executive-presentation-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Insurance Underwriting &amp; Claims Expert](https://benture.io/job/insurance-underwriting-claims-expert-at-braintrust)
+### 💼 [Logistics Operations SME](https://benture.io/job/logistics-operations-sme-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Corporate Transactions Specialist](https://benture.io/job/corporate-transactions-specialist-at-ixo)
+### 💼 [AI Data Collection Contributor - Italian (Switzerl](https://benture.io/job/ai-data-collection-contributor-italian-switzerl-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Java Engineer (Codebase Owner)](https://benture.io/job/senior-java-engineer-codebase-owner-at-afterquery)
+### 💼 [Producer and Director](https://benture.io/job/producer-and-director-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Editorial, Deck &amp; Document Designer - AI Training](https://benture.io/job/editorial-deck-document-designer-ai-training-at-braintrust)
+### 💼 [Packaging Trainer](https://benture.io/job/packaging-trainer-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [M&amp;A Transactions Attorney](https://benture.io/job/m-a-transactions-attorney-at-ixo)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-6)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Biologist](https://benture.io/job/computational-biologist-at-afterquery)
+### 💼 [Licensed Professional Engineer](https://benture.io/job/licensed-professional-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Brand &amp; Advertising Art Director](https://benture.io/job/brand-advertising-art-director-at-braintrust-1)
+### 💼 [Pathologist](https://benture.io/job/pathologist-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Management Consulting Specialist](https://benture.io/job/management-consulting-specialist-at-ixo)
+### 💼 [Finance Professional (Deals, ERP &amp; BI)](https://benture.io/job/finance-professional-deals-erp-bi-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Operations Research &amp; Applied Math Specialist](https://benture.io/job/operations-research-applied-math-specialist-at-afterquery)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-5)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Doctor - AI Evaluation](https://benture.io/job/medical-doctor-ai-evaluation-at-turing)
+### 💼 [Research Evaluation Writer](https://benture.io/job/research-evaluation-writer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [UI/UX Designer, In-Car Experience](https://benture.io/job/ui-ux-designer-in-car-experience-at-braintrust)
+### 💼 [Hospitalist Physician](https://benture.io/job/hospitalist-physician-at-micro1-3)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Financial Advisor — AI Evaluation](https://benture.io/job/financial-advisor-ai-evaluation-at-ixo)
+### 💼 [UI/UX, Visual Design &amp; 3D Artist](https://benture.io/job/ui-ux-visual-design-3d-artist-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Applied Statistician](https://benture.io/job/applied-statistician-at-afterquery)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-4)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Commercial Video Editor &amp; Post-Production Lead](https://benture.io/job/commercial-video-editor-post-production-lead-at-mercor)
+### 💼 [Robotics Video Annotator](https://benture.io/job/robotics-video-annotator-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Lead Content Author](https://benture.io/job/lead-content-author-at-braintrust)
+### 💼 [Health Insurance Card Annotator](https://benture.io/job/health-insurance-card-annotator-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Patent Attorney](https://benture.io/job/patent-attorney-at-ixo)
+### 💼 [ML/RL Research Engineer](https://benture.io/job/ml-rl-research-engineer-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Civil/Structural Field Engineer](https://benture.io/job/civil-structural-field-engineer-at-afterquery)
+### 💼 [AI Data Collection Contributor - German](https://benture.io/job/ai-data-collection-contributor-german-at-braintrust-2)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Motion Designer &amp; Creative Technologist](https://benture.io/job/senior-motion-designer-creative-technologist-at-mercor)
+### 💼 [Scientific Computing Task Author](https://benture.io/job/scientific-computing-task-author-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Content Author](https://benture.io/job/content-author-at-braintrust)
+### 💼 [Healthcare Professional (AI Model Training)](https://benture.io/job/healthcare-professional-ai-model-training-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Real Estate Broker](https://benture.io/job/real-estate-broker-at-ixo)
+### 💼 [AI Data Collection Contributor - German](https://benture.io/job/ai-data-collection-contributor-german-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Process &amp; Chemical Plant Engineer](https://benture.io/job/process-chemical-plant-engineer-at-afterquery)
+### 💼 [Python CAD Geometry Specialist](https://benture.io/job/python-cad-geometry-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Brand &amp; Advertising Art Director (AI)](https://benture.io/job/brand-advertising-art-director-ai-at-mercor)
+### 💼 [Biology &amp; Bioinformatics Research Contractor](https://benture.io/job/biology-bioinformatics-research-contractor-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Content Writer / Content Author](https://benture.io/job/content-writer-content-author-at-braintrust)
+### 💼 [AI Data Collection Contributor (German)](https://benture.io/job/ai-data-collection-contributor-german-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Mechanical &amp; Hardware Design Engineer](https://benture.io/job/senior-mechanical-hardware-design-engineer-at-ixo)
+### 💼 [Creative Technologist](https://benture.io/job/creative-technologist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Materials Characterisation Scientist](https://benture.io/job/materials-characterisation-scientist-at-afterquery)
+### 💼 [Enterprise SaaS Operations Specialist](https://benture.io/job/enterprise-saas-operations-specialist-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Editorial, Deck &amp; Document Designer](https://benture.io/job/editorial-deck-document-designer-at-mercor)
+### 💼 [AI Data Collection Contributor (French)](https://benture.io/job/ai-data-collection-contributor-french-at-braintrust-3)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Head of Recruiting, Product &amp; Engineering](https://benture.io/job/head-of-recruiting-product-engineering-at-braintrust)
+### 💼 [Senior Software Systems Research Specialist](https://benture.io/job/senior-software-systems-research-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Mechanical Simulation Engineer](https://benture.io/job/mechanical-simulation-engineer-at-ixo)
+### 💼 [Audio Engineer / Music Producer](https://benture.io/job/audio-engineer-music-producer-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Field Ecologist &amp; Wildlife/Fisheries Biologist](https://benture.io/job/field-ecologist-wildlife-fisheries-biologist-at-afterquery)
+### 💼 [AI Data Collection Contributor (French)](https://benture.io/job/ai-data-collection-contributor-french-at-braintrust-2)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [3D Generalist (Modeling, Rigging &amp; Animation)](https://benture.io/job/3d-generalist-modeling-rigging-animation-at-mercor)
+### 💼 [Product Designer](https://benture.io/job/product-designer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Hardware Design Engineer (AI Dataset Review)](https://benture.io/job/hardware-design-engineer-ai-dataset-review-at-braintrust)
+### 💼 [Controller, Finance Operations &amp; Risk](https://benture.io/job/controller-finance-operations-risk-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Software Engineer (AI Code Review)](https://benture.io/job/senior-software-engineer-ai-code-review-at-ixo)
+### 💼 [CAD &amp; Simulation Engineer](https://benture.io/job/cad-simulation-engineer-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Experimental Biologist &amp; Physiologist](https://benture.io/job/experimental-biologist-physiologist-at-afterquery)
+### 💼 [Quant Trader / Market Analyst](https://benture.io/job/quant-trader-market-analyst-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Architectural Visualization Specialist](https://benture.io/job/architectural-visualization-specialist-at-mercor)
+### 💼 [AI Data Collection Contributor (French)](https://benture.io/job/ai-data-collection-contributor-french-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Merchandising Program Specialist](https://benture.io/job/merchandising-program-specialist-at-braintrust)
+### 💼 [Scrum Master](https://benture.io/job/scrum-master-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Software Engineering Contributor](https://benture.io/job/software-engineering-contributor-at-ixo)
+### 💼 [Capital Markets Expert (ECM/DCM/Leveraged Finance)](https://benture.io/job/capital-markets-expert-ecm-dcm-leveraged-finance-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Analytical &amp; Physical Chemist](https://benture.io/job/analytical-physical-chemist-at-afterquery)
+### 💼 [Legal &amp; Compliance Contractor](https://benture.io/job/legal-compliance-contractor-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Music Producer &amp; Audio Post Specialist (AI)](https://benture.io/job/music-producer-audio-post-specialist-ai-at-mercor)
+### 💼 [AI Data Collection Contributor - French](https://benture.io/job/ai-data-collection-contributor-french-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Social Media Coordinator](https://benture.io/job/social-media-coordinator-at-braintrust)
+### 💼 [Business Document Specialist](https://benture.io/job/business-document-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [ML Benchmark Researcher](https://benture.io/job/ml-benchmark-researcher-at-ixo)
+### 💼 [Treasury &amp; Corporate Financing Expert](https://benture.io/job/treasury-corporate-financing-expert-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Clinical &amp; Biomedical Measurement Scientist](https://benture.io/job/clinical-biomedical-measurement-scientist-at-afterquery)
+### 💼 [Software Developer (AI Research Data)](https://benture.io/job/software-developer-ai-research-data-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior CAD &amp; Simulation Engineer](https://benture.io/job/senior-cad-simulation-engineer-at-turing)
+### 💼 [AI Data Collection Contributor - Spanish](https://benture.io/job/ai-data-collection-contributor-spanish-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Software Engineer](https://benture.io/job/software-engineer-at-mercor-4)
+### 💼 [Toast POS Specialist, Hospitality](https://benture.io/job/toast-pos-specialist-hospitality-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Software Engineer (Scala)](https://benture.io/job/senior-software-engineer-scala-at-braintrust)
+### 💼 [Hardware Design Engineer (Mac Required)](https://benture.io/job/hardware-design-engineer-mac-required-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Full-Stack Engineer (Next.js)](https://benture.io/job/full-stack-engineer-next-js-at-ixo)
+### 💼 [AI Data Collection Contributor - Spanish (Chile)](https://benture.io/job/ai-data-collection-contributor-spanish-chile-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Power Systems &amp; Protection Engineer](https://benture.io/job/power-systems-protection-engineer-at-afterquery)
+### 💼 [Technology Consulting Specialist](https://benture.io/job/technology-consulting-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Human-AI Interaction Evaluator](https://benture.io/job/human-ai-interaction-evaluator-at-turing)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-3)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Responsible AI / Security Specialist](https://benture.io/job/responsible-ai-security-specialist-at-mercor)
+### 💼 [Visual Art Curator](https://benture.io/job/visual-art-curator-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Merchandising Manager](https://benture.io/job/merchandising-manager-at-braintrust)
+### 💼 [AI Data Collection Contributor (Arabic)](https://benture.io/job/ai-data-collection-contributor-arabic-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Full-Stack Engineer (Next.js)](https://benture.io/job/senior-full-stack-engineer-next-js-at-ixo)
+### 💼 [Bloomberg Financial Workflow Specialist](https://benture.io/job/bloomberg-financial-workflow-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Ocean, Atmosphere &amp; Earth Observation Scientist](https://benture.io/job/ocean-atmosphere-earth-observation-scientist-at-afterquery)
+### 💼 [AI Data Collection Contributor - Bulgarian](https://benture.io/job/ai-data-collection-contributor-bulgarian-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Research Engineer (Scientific Computing)](https://benture.io/job/research-engineer-scientific-computing-at-turing)
+### 💼 [Financial AI Workflow Evaluation Specialist](https://benture.io/job/financial-ai-workflow-evaluation-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [DevOps / Infrastructure Engineer](https://benture.io/job/devops-infrastructure-engineer-at-mercor)
+### 💼 [AI Data Collection Contributor (Danish)](https://benture.io/job/ai-data-collection-contributor-danish-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Sr UX/UI Designer, In-Car Experience](https://benture.io/job/sr-ux-ui-designer-in-car-experience-at-braintrust)
+### 💼 [Product Manager (AI Training)](https://benture.io/job/product-manager-ai-training-at-terac)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [CAD Design Instructor](https://benture.io/job/cad-design-instructor-at-ixo)
+### 💼 [Insurance Policy Analyst](https://benture.io/job/insurance-policy-analyst-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Mechanical &amp; Aerospace Test &amp; Reliability Engineer](https://benture.io/job/mechanical-aerospace-test-reliability-engineer-at-afterquery)
+### 💼 [AI Data Collection Contributor - Finnish](https://benture.io/job/ai-data-collection-contributor-finnish-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Python Software Engineer](https://benture.io/job/senior-python-software-engineer-at-turing)
+### 💼 [US Tax Statute Analyst](https://benture.io/job/us-tax-statute-analyst-at-ixo-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Formal Mathematics Specialist](https://benture.io/job/formal-mathematics-specialist-at-mercor)
+### 💼 [Computational Materials Scientist](https://benture.io/job/computational-materials-scientist-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Part-Time D2C Sales Representative](https://benture.io/job/part-time-d2c-sales-representative-at-braintrust)
+### 💼 [AI Data Collection Contributor (Hebrew)](https://benture.io/job/ai-data-collection-contributor-hebrew-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Secure Software Task Engineer](https://benture.io/job/secure-software-task-engineer-at-ixo)
+### 💼 [Derivatives Documentation Counsel](https://benture.io/job/derivatives-documentation-counsel-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Public Sector Expert](https://benture.io/job/public-sector-expert-at-afterquery)
+### 💼 [AI Data Collection Contributor - Malay](https://benture.io/job/ai-data-collection-contributor-malay-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Life Sciences Expert](https://benture.io/job/computational-life-sciences-expert-at-turing)
+### 💼 [Aviation Maintenance Inspection Specialist](https://benture.io/job/aviation-maintenance-inspection-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Customer Service / E-commerce Specialist](https://benture.io/job/customer-service-e-commerce-specialist-at-mercor)
+### 💼 [AI Data Collection Contributor (Swedish)](https://benture.io/job/ai-data-collection-contributor-swedish-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Full-Stack Engineer (Technical Audit)](https://benture.io/job/senior-full-stack-engineer-technical-audit-at-braintrust)
+### 💼 [Electronics Quality Engineer](https://benture.io/job/electronics-quality-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Open-Source Maintainer](https://benture.io/job/open-source-maintainer-at-ixo)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-2)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Energy Expert](https://benture.io/job/energy-expert-at-afterquery)
+### 💼 [Industrial Field-Service Diagnostics Specialist](https://benture.io/job/industrial-field-service-diagnostics-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [AI Assistant Rater](https://benture.io/job/ai-assistant-rater-at-turing-1)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Mechanical CAD Engineer](https://benture.io/job/mechanical-cad-engineer-at-mercor-1)
+### 💼 [Manufacturing Quality and Source Inspector](https://benture.io/job/manufacturing-quality-and-source-inspector-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Graphic Designer (Canva)](https://benture.io/job/senior-graphic-designer-canva-at-braintrust)
+### 💼 [AI Data Collection Contributor](https://benture.io/job/ai-data-collection-contributor-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Mechanical Product Design Engineer](https://benture.io/job/mechanical-product-design-engineer-at-ixo)
+### 💼 [Metallurgy and Welding Inspection Specialist](https://benture.io/job/metallurgy-and-welding-inspection-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Agriculture Expert](https://benture.io/job/agriculture-expert-at-afterquery)
+### 💼 [Chemist &amp; Chemical Engineer](https://benture.io/job/chemist-chemical-engineer-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Quality Control Engineer - AI Data Evaluation](https://benture.io/job/quality-control-engineer-ai-data-evaluation-at-turing)
+### 💼 [Expressive Voice AI Trainer - Simplified Chinese](https://benture.io/job/expressive-voice-ai-trainer-simplified-chinese-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Finance Domain Expert (AI Training)](https://benture.io/job/finance-domain-expert-ai-training-at-mercor-1)
+### 💼 [Nondestructive Testing Specialist](https://benture.io/job/nondestructive-testing-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Plant Reliability Engineer - AI Training](https://benture.io/job/plant-reliability-engineer-ai-training-at-braintrust)
+### 💼 [Korean Voice AI Trainer](https://benture.io/job/korean-voice-ai-trainer-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Data Engineer — Early Career](https://benture.io/job/data-engineer-early-career-at-ixo)
+### 💼 [Robotics Simulation Specialist](https://benture.io/job/robotics-simulation-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Radioactive Materials &amp; Health Physics Expert](https://benture.io/job/radioactive-materials-health-physics-expert-at-afterquery)
+### 💼 [Vietnamese Voice AI Trainer](https://benture.io/job/vietnamese-voice-ai-trainer-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Nutrition Domain Expert (AI Data)](https://benture.io/job/nutrition-domain-expert-ai-data-at-turing)
+### 💼 [Voice and Speech Analyst](https://benture.io/job/voice-and-speech-analyst-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
