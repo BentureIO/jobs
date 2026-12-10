@@ -2,507 +2,507 @@
 
 > Automatically updated daily with the latest remote opportunities from [Benture.io](https://benture.io/)
 
-*Last updated: December 9, 2026 at 08:03 PM UTC*
+*Last updated: December 10, 2026 at 10:01 PM UTC*
 
 <!-- JOBS_START -->
 ## 🎯 100 Current Job Openings
 
-### 💼 [Product Designer](https://benture.io/job/product-designer-at-braintrust)
+### 💼 [Public Health Expert](https://benture.io/job/public-health-expert-at-mercor-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Graphic Designer](https://benture.io/job/graphic-designer-at-ixo)
+### 💼 [Clinical Case Manager](https://benture.io/job/clinical-case-manager-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Full-Stack Engineer](https://benture.io/job/senior-full-stack-engineer-at-braintrust)
+### 💼 [Data Science Expert](https://benture.io/job/data-science-expert-at-mercor-4)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Mechanical CAD Assembly Analyst](https://benture.io/job/mechanical-cad-assembly-analyst-at-ixo)
+### 💼 [Physics Assessment Author](https://benture.io/job/physics-assessment-author-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Frontend Engineer](https://benture.io/job/senior-frontend-engineer-at-braintrust)
+### 💼 [Chemical Engineering Expert](https://benture.io/job/chemical-engineering-expert-at-mercor-3)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Language and Speech Reviewer](https://benture.io/job/language-and-speech-reviewer-at-ixo)
+### 💼 [Corporate &amp; M&amp;A Attorney](https://benture.io/job/corporate-m-a-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Product Manager](https://benture.io/job/product-manager-at-braintrust)
+### 💼 [Litigation Attorney (AI Research Study)](https://benture.io/job/litigation-attorney-ai-research-study-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Audio Transcription Specialist](https://benture.io/job/audio-transcription-specialist-at-ixo)
+### 💼 [C#/.NET Backend Developer](https://benture.io/job/c-net-backend-developer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Head of Lifecycle Marketing](https://benture.io/job/head-of-lifecycle-marketing-at-braintrust)
+### 💼 [Excel Modelling Specialist](https://benture.io/job/excel-modelling-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Chemical Process Engineering Reviewer](https://benture.io/job/chemical-process-engineering-reviewer-at-ixo)
+### 💼 [Video Recorder](https://benture.io/job/video-recorder-at-micro1-2)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Quality Manager](https://benture.io/job/quality-manager-at-braintrust)
+### 💼 [Compliance Officer](https://benture.io/job/compliance-officer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Circuit Design and Simulation Engineer](https://benture.io/job/circuit-design-and-simulation-engineer-at-ixo)
+### 💼 [Video Recording Contributor](https://benture.io/job/video-recording-contributor-at-micro1-2)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Head of Business &amp; Corporate Development](https://benture.io/job/head-of-business-corporate-development-at-braintrust)
+### 💼 [Project Lead / Pod Lead / Reviewer](https://benture.io/job/project-lead-pod-lead-reviewer-at-turing)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Civil Engineering Specialist](https://benture.io/job/civil-engineering-specialist-at-ixo)
+### 💼 [Cloud Engineer](https://benture.io/job/cloud-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Business Operations Associate](https://benture.io/job/business-operations-associate-at-braintrust)
+### 💼 [Video Recording Contributor](https://benture.io/job/video-recording-contributor-at-micro1-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Teacher and Assessment Writer](https://benture.io/job/teacher-and-assessment-writer-at-ixo)
+### 💼 [AI Chat and Search Evaluator](https://benture.io/job/ai-chat-and-search-evaluator-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Interpreter](https://benture.io/job/medical-interpreter-at-ixo)
+### 💼 [Video Recorder (Thai Speakers)](https://benture.io/job/video-recorder-thai-speakers-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Machining and Field-Plan Specialist](https://benture.io/job/machining-and-field-plan-specialist-at-ixo)
+### 💼 [Applied Doctoral Researcher](https://benture.io/job/applied-doctoral-researcher-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Computational Materials Specialist](https://benture.io/job/computational-materials-specialist-at-ixo)
+### 💼 [Video Recording Contributor](https://benture.io/job/video-recording-contributor-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Construction Technical Reviewer](https://benture.io/job/construction-technical-reviewer-at-ixo)
+### 💼 [Electrical Engineering Specialist](https://benture.io/job/electrical-engineering-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Cryptanalysis &amp; Reverse Engineering Specialist](https://benture.io/job/cryptanalysis-reverse-engineering-specialist-at-ixo)
+### 💼 [Musician](https://benture.io/job/musician-at-micro1-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Statistical &amp; Condensed-Matter Physics Specialist](https://benture.io/job/statistical-condensed-matter-physics-specialist-at-ixo)
+### 💼 [Biology PhD Expert - AI Annotation](https://benture.io/job/biology-phd-expert-ai-annotation-at-braintrust)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Journalist &amp; Writer (AI Review)](https://benture.io/job/journalist-writer-ai-review-at-ixo)
+### 💼 [Business Intelligence Specialist](https://benture.io/job/business-intelligence-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Document Privacy and Data Quality Reviewer](https://benture.io/job/document-privacy-and-data-quality-reviewer-at-ixo)
+### 💼 [Photographer](https://benture.io/job/photographer-at-micro1-4)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Military Intelligence Expert (Korean)](https://benture.io/job/military-intelligence-expert-korean-at-micro1)
+### 💼 [Mortgage Loan Officer — AI Evaluation](https://benture.io/job/mortgage-loan-officer-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Content Writer](https://benture.io/job/content-writer-at-ixo)
+### 💼 [Photographer](https://benture.io/job/photographer-at-micro1-3)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Network Engineer](https://benture.io/job/network-engineer-at-ixo)
+### 💼 [Behavioral Economist - AI Evaluation](https://benture.io/job/behavioral-economist-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Domain Data Annotator](https://benture.io/job/domain-data-annotator-at-ixo)
+### 💼 [Software Engineering Specialist](https://benture.io/job/software-engineering-specialist-at-micro1-2)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Music and Sound Annotator](https://benture.io/job/music-and-sound-annotator-at-ixo)
+### 💼 [Bankruptcy Attorney](https://benture.io/job/bankruptcy-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Audio Engineer and Sound Designer](https://benture.io/job/audio-engineer-and-sound-designer-at-ixo)
+### 💼 [Applied Economics and Econometrics Analyst](https://benture.io/job/applied-economics-and-econometrics-analyst-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Gaming Expert (AI Model Evaluation)](https://benture.io/job/gaming-expert-ai-model-evaluation-at-ixo)
+### 💼 [Software Test and Evaluation Engineer](https://benture.io/job/software-test-and-evaluation-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Gene Editing Scientific Reviewer](https://benture.io/job/gene-editing-scientific-reviewer-at-ixo)
+### 💼 [Video Recorder](https://benture.io/job/video-recorder-at-micro1-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Geoscience Specialist](https://benture.io/job/geoscience-specialist-at-ixo)
+### 💼 [Environmental Science and Engineering Specialist](https://benture.io/job/environmental-science-and-engineering-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Military Intelligence Expert](https://benture.io/job/military-intelligence-expert-at-micro1)
+### 💼 [Patent Agent](https://benture.io/job/patent-agent-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Graduate Research Contributor](https://benture.io/job/graduate-research-contributor-at-ixo)
+### 💼 [Forensic Accountant — AI Evaluation](https://benture.io/job/forensic-accountant-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [German-Speaking Military Intelligence Expert](https://benture.io/job/german-speaking-military-intelligence-expert-at-micro1)
+### 💼 [Bilingual Psychiatrist](https://benture.io/job/bilingual-psychiatrist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [History Expert](https://benture.io/job/history-expert-at-ixo)
+### 💼 [Certified Financial Planner — AI Evaluation](https://benture.io/job/certified-financial-planner-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Military Operations Expert (German)](https://benture.io/job/military-operations-expert-german-at-micro1)
+### 💼 [Physical Therapist](https://benture.io/job/physical-therapist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [HVAC Diagnostic Specialist](https://benture.io/job/hvac-diagnostic-specialist-at-ixo)
+### 💼 [Machine Learning &amp; Data Science Researcher](https://benture.io/job/machine-learning-data-science-researcher-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Military Operations Expert (USFK Veterans)](https://benture.io/job/military-operations-expert-usfk-veterans-at-micro1)
+### 💼 [Pharmacology and Drug Development Specialist](https://benture.io/job/pharmacology-and-drug-development-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [ML Inference and GPU Engineer](https://benture.io/job/ml-inference-and-gpu-engineer-at-ixo)
+### 💼 [Photographer (Sony Alpha 1 II)](https://benture.io/job/photographer-sony-alpha-1-ii-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Behavioural Observation Specialist](https://benture.io/job/behavioural-observation-specialist-at-ixo)
+### 💼 [Developer Workflow Engineer](https://benture.io/job/developer-workflow-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Investigative Interview Evaluation Specialist](https://benture.io/job/investigative-interview-evaluation-specialist-at-ixo)
+### 💼 [Registered Nurse](https://benture.io/job/registered-nurse-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [IT Support Specialist](https://benture.io/job/it-support-specialist-at-ixo)
+### 💼 [Language Reviewer](https://benture.io/job/language-reviewer-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Office Manager](https://benture.io/job/office-manager-at-ixo)
+### 💼 [Paralegal](https://benture.io/job/paralegal-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Emergency Medical Technician](https://benture.io/job/emergency-medical-technician-at-ixo)
+### 💼 [Tax Attorney](https://benture.io/job/tax-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Psychology Research Specialist](https://benture.io/job/psychology-research-specialist-at-ixo)
+### 💼 [Consulting Deliverables Analyst](https://benture.io/job/consulting-deliverables-analyst-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [AI Engineering Consultant](https://benture.io/job/ai-engineering-consultant-at-braintrust)
+### 💼 [Immigration Attorney](https://benture.io/job/immigration-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Laboratory Scientist](https://benture.io/job/medical-laboratory-scientist-at-ixo)
+### 💼 [SQL and Analytics Engineer](https://benture.io/job/sql-and-analytics-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Financial App Data Contributor](https://benture.io/job/financial-app-data-contributor-at-braintrust)
+### 💼 [Chemistry Specialist](https://benture.io/job/chemistry-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Publications Writer](https://benture.io/job/medical-publications-writer-at-ixo)
+### 💼 [Nurse Practitioner](https://benture.io/job/nurse-practitioner-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Lead Product Manager, Wealth Management Platform](https://benture.io/job/lead-product-manager-wealth-management-platform-at-braintrust)
+### 💼 [Quantitative Analyst - AI Evaluation](https://benture.io/job/quantitative-analyst-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Property Manager](https://benture.io/job/property-manager-at-ixo)
+### 💼 [Project Manager](https://benture.io/job/project-manager-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [UX Designer, In-Vehicle Experiences](https://benture.io/job/ux-designer-in-vehicle-experiences-at-braintrust)
+### 💼 [Physician Assistant](https://benture.io/job/physician-assistant-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Revenue Operations and CRM Specialist](https://benture.io/job/revenue-operations-and-crm-specialist-at-ixo)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-10)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Coding Annotator / LLM Eval Engineer](https://benture.io/job/coding-annotator-llm-eval-engineer-at-braintrust)
+### 💼 [Security Onion Specialist](https://benture.io/job/security-onion-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Customer Support Specialist](https://benture.io/job/customer-support-specialist-at-ixo)
+### 💼 [Video Data Collector (Insta360)](https://benture.io/job/video-data-collector-insta360-at-micro1-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Sanity + Next.js Developer](https://benture.io/job/senior-sanity-next-js-developer-at-braintrust)
+### 💼 [Statistics and Experimentation Specialist](https://benture.io/job/statistics-and-experimentation-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Diagnostic Medical Sonographer](https://benture.io/job/diagnostic-medical-sonographer-at-ixo)
+### 💼 [Video Data Collector (Insta360 X-series)](https://benture.io/job/video-data-collector-insta360-x-series-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Digital Tech - Photographer](https://benture.io/job/digital-tech-photographer-at-braintrust)
+### 💼 [Licensed Clinical Psychologist](https://benture.io/job/licensed-clinical-psychologist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Sales Manager](https://benture.io/job/sales-manager-at-ixo)
+### 💼 [Gift &amp; Membership Card Photo Contributor](https://benture.io/job/gift-membership-card-photo-contributor-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Personal Finance &amp; Tax Expert - AI Training](https://benture.io/job/personal-finance-tax-expert-ai-training-at-braintrust)
+### 💼 [Mechanical Engineering Specialist](https://benture.io/job/mechanical-engineering-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Federal and Military Reporting Specialist](https://benture.io/job/federal-and-military-reporting-specialist-at-ixo)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-9)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Personal Finance &amp; Tax Expert](https://benture.io/job/senior-personal-finance-tax-expert-at-braintrust)
+### 💼 [Adolescent Clinical Safety Specialist](https://benture.io/job/adolescent-clinical-safety-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Investment Funds Attorney](https://benture.io/job/investment-funds-attorney-at-ixo)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-8)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [U.S. Attorney &amp; Legal Expert - AI Training](https://benture.io/job/u-s-attorney-legal-expert-ai-training-at-braintrust)
+### 💼 [Venture Capital Associate - AI Evaluation](https://benture.io/job/venture-capital-associate-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Health Economics Specialist](https://benture.io/job/health-economics-specialist-at-ixo)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-7)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [GTM Engineer / Growth Operator (AI Eval)](https://benture.io/job/gtm-engineer-growth-operator-ai-eval-at-mercor)
+### 💼 [Media and Communications Specialist](https://benture.io/job/media-and-communications-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior U.S. Attorney &amp; Legal Expert](https://benture.io/job/senior-u-s-attorney-legal-expert-at-braintrust)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-6)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Health Information Management Specialist](https://benture.io/job/health-information-management-specialist-at-ixo)
+### 💼 [Biology Specialist](https://benture.io/job/biology-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [SWE Bench Engineer - Python](https://benture.io/job/swe-bench-engineer-python-at-turing)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-5)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Revenue Operations Expert](https://benture.io/job/revenue-operations-expert-at-mercor)
+### 💼 [Materials Engineering Specialist](https://benture.io/job/materials-engineering-specialist-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Consumer App Data Contributor](https://benture.io/job/consumer-app-data-contributor-at-braintrust)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-4)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Healthcare Quality Specialist](https://benture.io/job/healthcare-quality-specialist-at-ixo)
+### 💼 [Registered Dietitian](https://benture.io/job/registered-dietitian-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Sales Leader – AI Agent Evaluation](https://benture.io/job/sales-leader-ai-agent-evaluation-at-mercor)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-3)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Data Scientist, Product Analytics](https://benture.io/job/data-scientist-product-analytics-at-braintrust)
+### 💼 [Oncologist (Attending)](https://benture.io/job/oncologist-attending-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Hospitalist Clinical Record Reviewer](https://benture.io/job/hospitalist-clinical-record-reviewer-at-ixo)
+### 💼 [Tax Accountant — AI Evaluation](https://benture.io/job/tax-accountant-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [SDR/BDR – AI Agent Evaluation](https://benture.io/job/sdr-bdr-ai-agent-evaluation-at-mercor)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-2)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Physician - Medical Content Reviewer](https://benture.io/job/physician-medical-content-reviewer-at-braintrust)
+### 💼 [Oncology Fellow (AI Training)](https://benture.io/job/oncology-fellow-ai-training-at-mercor)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Human Resources Specialist](https://benture.io/job/human-resources-specialist-at-ixo)
+### 💼 [Audit Expert - AI Evaluation](https://benture.io/job/audit-expert-ai-evaluation-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [STEM PhD Expert for AI Reasoning &amp; Evaluation](https://benture.io/job/stem-phd-expert-for-ai-reasoning-evaluation-at-braintrust)
+### 💼 [Senior JavaScript Engineer](https://benture.io/job/senior-javascript-engineer-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Law Student Research Contributor](https://benture.io/job/law-student-research-contributor-at-ixo)
+### 💼 [iPhone Video Recorder](https://benture.io/job/iphone-video-recorder-at-micro1-1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Quantitative Finance AI Evaluator](https://benture.io/job/quantitative-finance-ai-evaluator-at-braintrust)
+### 💼 [Corporate Finance and FP&amp;A Analyst](https://benture.io/job/corporate-finance-and-fp-a-analyst-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [BigLaw Legal Analyst](https://benture.io/job/biglaw-legal-analyst-at-ixo)
+### 💼 [Senior TypeScript Engineer](https://benture.io/job/senior-typescript-engineer-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Mandarin Chinese Speech Data Contributor](https://benture.io/job/mandarin-chinese-speech-data-contributor-at-braintrust)
+### 💼 [Korean-Speaking iPhone Video Recorder](https://benture.io/job/korean-speaking-iphone-video-recorder-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Marketing Specialist](https://benture.io/job/marketing-specialist-at-ixo)
+### 💼 [Dentist - Case Writing &amp; Review](https://benture.io/job/dentist-case-writing-review-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Senior Software Engineer (Scala, ML)](https://benture.io/job/senior-software-engineer-scala-ml-at-braintrust)
+### 💼 [Senior Python Engineer (Codebase Owner)](https://benture.io/job/senior-python-engineer-codebase-owner-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Assistant](https://benture.io/job/medical-assistant-at-ixo)
+### 💼 [Spectrum Auction Strategist](https://benture.io/job/spectrum-auction-strategist-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [IAM Active Directory Engineer](https://benture.io/job/iam-active-directory-engineer-at-braintrust)
+### 💼 [Commercial Litigation Drafting Attorney](https://benture.io/job/commercial-litigation-drafting-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Medical Coding Specialist](https://benture.io/job/medical-coding-specialist-at-ixo)
+### 💼 [FP&amp;A Analyst](https://benture.io/job/fp-a-analyst-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Cloud Network Engineer](https://benture.io/job/cloud-network-engineer-at-braintrust)
+### 💼 [Mandarin-Speaking iPhone Video Recorder](https://benture.io/job/mandarin-speaking-iphone-video-recorder-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Bilingual Mental Health Specialist](https://benture.io/job/bilingual-mental-health-specialist-at-ixo)
+### 💼 [Big Data Engineer](https://benture.io/job/big-data-engineer-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Python/GenAI Engineer](https://benture.io/job/python-genai-engineer-at-braintrust)
+### 💼 [Valuation &amp; Transaction Advisory Expert](https://benture.io/job/valuation-transaction-advisory-expert-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Notary Public](https://benture.io/job/notary-public-at-ixo)
+### 💼 [Legal Recruiter](https://benture.io/job/legal-recruiter-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [French Expressive Voice AI Trainer](https://benture.io/job/french-expressive-voice-ai-trainer-at-braintrust)
+### 💼 [Family Law Attorney](https://benture.io/job/family-law-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Occupational Therapist](https://benture.io/job/occupational-therapist-at-ixo)
+### 💼 [Equity Research Analyst](https://benture.io/job/equity-research-analyst-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Italian Voice AI Trainer](https://benture.io/job/italian-voice-ai-trainer-at-braintrust)
+### 💼 [Physician &amp; Clinical Recruiter](https://benture.io/job/physician-clinical-recruiter-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Pharmacy Technician](https://benture.io/job/pharmacy-technician-at-ixo)
+### 💼 [Commercial Contract Review Attorney](https://benture.io/job/commercial-contract-review-attorney-at-ixo)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Security Researcher (Vulnerability/CTF)](https://benture.io/job/security-researcher-vulnerability-ctf-at-afterquery)
+### 💼 [Credit Analyst (Corporate &amp; Commercial)](https://benture.io/job/credit-analyst-corporate-commercial-at-afterquery)
 **🔥 Today** | 🌐 Remote
 
 ---
 
-### 💼 [Internal Medicine Hospitalist](https://benture.io/job/internal-medicine-hospitalist-at-micro1-1)
+### 💼 [Finance &amp; Accounting Recruiter](https://benture.io/job/finance-accounting-recruiter-at-micro1)
 **🔥 Today** | 🌐 Remote
 
 ---
