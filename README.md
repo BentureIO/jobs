@@ -2,10 +2,30 @@
 
 > Automatically updated daily with the latest remote opportunities from [Benture.io](https://benture.io/)
 
-*Last updated: December 16, 2026 at 01:57 AM UTC*
+*Last updated: December 16, 2026 at 04:45 PM UTC*
 
 <!-- JOBS_START -->
 ## 🎯 100 Current Job Openings
+
+### 💼 [Senior Java &amp; IAM Engineer](https://benture.io/job/senior-java-iam-engineer-at-braintrust)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Robotics Data Collection Specialist](https://benture.io/job/robotics-data-collection-specialist-at-micro1-1)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Video Annotator (AI Training Data)](https://benture.io/job/video-annotator-ai-training-data-at-terac)
+**🔥 Today** | 🌐 Remote
+
+---
+
+### 💼 [Business Analyst, Excel &amp; Forecasting](https://benture.io/job/business-analyst-excel-forecasting-at-micro1)
+**🔥 Today** | 🌐 Remote
+
+---
 
 ### 💼 [AFSIM Engineer](https://benture.io/job/afsim-engineer-at-micro1)
 **🔥 Today** | 🌐 Remote
@@ -98,92 +118,92 @@
 ---
 
 ### 💼 [Band Members](https://benture.io/job/band-members-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Band Members (Music Recording Project)](https://benture.io/job/band-members-music-recording-project-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Band Members - Music Recordings](https://benture.io/job/band-members-music-recordings-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Antitrust Law Expert (AI Training)](https://benture.io/job/antitrust-law-expert-ai-training-at-mercor)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Materials Science Expert (AI Training)](https://benture.io/job/materials-science-expert-ai-training-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Commodities Trading Law Expert](https://benture.io/job/commodities-trading-law-expert-at-mercor)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Musician (AI Training Recordings)](https://benture.io/job/musician-ai-training-recordings-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Space Law &amp; Aerospace Regulation Attorney](https://benture.io/job/space-law-aerospace-regulation-attorney-at-mercor)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Band Members for AI Training](https://benture.io/job/band-members-for-ai-training-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Legal Ethics Law Expert (AI Training)](https://benture.io/job/legal-ethics-law-expert-ai-training-at-mercor)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Musician for AI Training Recordings](https://benture.io/job/musician-for-ai-training-recordings-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Federal Indian Law Expert (AI Training Data)](https://benture.io/job/federal-indian-law-expert-ai-training-data-at-mercor)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Singer (AI Training Recordings)](https://benture.io/job/singer-ai-training-recordings-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Sports Law Expert (AI Training)](https://benture.io/job/sports-law-expert-ai-training-at-mercor)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Lean 4 Formal Proof Developer](https://benture.io/job/lean-4-formal-proof-developer-at-terac)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [Automotive Design Lead, Machined Parts and GD&amp;T](https://benture.io/job/automotive-design-lead-machined-parts-and-gd-t-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [General Physician](https://benture.io/job/general-physician-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
 ### 💼 [CDI Specialist](https://benture.io/job/cdi-specialist-at-micro1)
-**🔥 Today** | 🌐 Remote
+**⭐ Yesterday** | 🌐 Remote
 
 ---
 
@@ -218,32 +238,32 @@
 ---
 
 ### 💼 [Foreign Language Education Specialist](https://benture.io/job/foreign-language-education-specialist-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Cryptanalysis Expert](https://benture.io/job/cryptanalysis-expert-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [English &amp; Literature Education Specialist](https://benture.io/job/english-literature-education-specialist-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Arts &amp; Humanities Education Specialist](https://benture.io/job/arts-humanities-education-specialist-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Natural Sciences Education Specialist](https://benture.io/job/natural-sciences-education-specialist-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Imagery Analyst - AI Training Data](https://benture.io/job/imagery-analyst-ai-training-data-at-micro1)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
@@ -283,57 +303,57 @@
 ---
 
 ### 💼 [US CPA for Paid AI Training](https://benture.io/job/us-cpa-for-paid-ai-training-at-terac)
-**📅 2 days ago** | 🌐 Remote
+**📅 3 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [AI Rater - Portuguese (Android)](https://benture.io/job/ai-rater-portuguese-android-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [AI Rater - Spanish (Android)](https://benture.io/job/ai-rater-spanish-android-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Mobile AI Rater (Indonesian)](https://benture.io/job/mobile-ai-rater-indonesian-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Arabic AI Rater (Android)](https://benture.io/job/arabic-ai-rater-android-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Turkish Android AI Rater](https://benture.io/job/turkish-android-ai-rater-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Korean Android AI Response Rater](https://benture.io/job/korean-android-ai-response-rater-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Android AI Rater (Japanese)](https://benture.io/job/android-ai-rater-japanese-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [English Language Expert (LLM Training)](https://benture.io/job/english-language-expert-llm-training-at-turing)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [SMB Hiring Manager - AI Agent Pilot](https://benture.io/job/smb-hiring-manager-ai-agent-pilot-at-terac)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Creative Professionals Survey](https://benture.io/job/creative-professionals-survey-at-mercor)
-**📅 3 days ago** | 🌐 Remote
+**📅 4 days ago** | 🌐 Remote
 
 ---
 
@@ -473,37 +493,17 @@
 ---
 
 ### 💼 [Mandarin-Speaking iPhone Video Recorder](https://benture.io/job/mandarin-speaking-iphone-video-recorder-at-micro1-1)
-**📅 4 days ago** | 🌐 Remote
+**📅 5 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [COBOL &amp; Java Migration Expert – AI Training](https://benture.io/job/cobol-java-migration-expert-ai-training-at-braintrust)
-**📅 4 days ago** | 🌐 Remote
+**📅 5 days ago** | 🌐 Remote
 
 ---
 
 ### 💼 [Video Recorder](https://benture.io/job/video-recorder-at-micro1-3)
-**📅 4 days ago** | 🌐 Remote
-
----
-
-### 💼 [Korean-Speaking iPhone Video Recorder](https://benture.io/job/korean-speaking-iphone-video-recorder-at-micro1-1)
-**📅 4 days ago** | 🌐 Remote
-
----
-
-### 💼 [Aerospace Design Lead - GD&amp;T](https://benture.io/job/aerospace-design-lead-gd-t-at-micro1)
-**📅 4 days ago** | 🌐 Remote
-
----
-
-### 💼 [Senior Mechanical Design Engineer](https://benture.io/job/senior-mechanical-design-engineer-at-micro1-1)
-**📅 4 days ago** | 🌐 Remote
-
----
-
-### 💼 [Senior Mechanical Design Engineer (Robotics)](https://benture.io/job/senior-mechanical-design-engineer-robotics-at-micro1)
-**📅 4 days ago** | 🌐 Remote
+**📅 5 days ago** | 🌐 Remote
 
 ---
 
