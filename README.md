@@ -373,7 +373,7 @@
 ---
 
 ### 💼 [AI Conversation Evaluation Specialist](https://benture.io/job/ai-conversation-evaluation-specialist-at-turing)
-**📅 5 days ago** | 🌐 Remote
+**📅 6 days ago** | 🌐 Remote
 
 ---
 
