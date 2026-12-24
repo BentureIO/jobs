@@ -2,7 +2,7 @@
 
 > Automatically updated daily with the latest remote opportunities from [Benture.io](https://benture.io/)
 
-*Last updated: December 24, 2026 at 01:20 PM UTC*
+*Last updated: December 24, 2026 at 01:21 PM UTC*
 
 <!-- JOBS_START -->
 ## 🎯 100 Current Job Openings
@@ -73,7 +73,7 @@
 ---
 
 ### 💼 [Adobe Experience Cloud Annotator](https://benture.io/job/adobe-experience-cloud-annotator-at-turing)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
