@@ -83,7 +83,7 @@
 ---
 
 ### 💼 [Earth Science Subject Matter Expert](https://benture.io/job/earth-science-subject-matter-expert-at-turing)
-**⭐ Yesterday** | 🌐 Remote
+**📅 2 days ago** | 🌐 Remote
 
 ---
 
